@@ -1,0 +1,57 @@
+@charset "UTF-8";
+
+/*
+
+azul escuro #00168C
+rosa claro #BE22F6
+roxo claro #7B54EE
+
+*/
+
+* {
+    font-family:Georgia, 'Times New Roman', Times, serif ;
+
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body, html {
+    background-color:#00168C ;
+
+    height: 100vh;
+    width: 100vw;
+}
+
+main {
+    position: relative;
+    height: 100vh;
+    width: 100vw;
+}
+
+#login {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    overflow: hidden;
+
+    background-color: white;
+    width: 250px;
+    height: 500px;
+    border-radius: 20px;
+    box-shadow: 0px 10px 10px rgba(0, 0, 0, 0.514);
+}
+
+#imagem {
+    display: block;
+    background:#00168C url(../imagens/cadeado.login.enc) no-repeat;
+    background-size: cover;
+    background-position: center bottom;
+    height: 200px;
+}
+
+#formulario {
+    display: block;
+    padding: 10px;
+}
