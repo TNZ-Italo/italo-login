@@ -11,6 +11,7 @@
 
     #login {
         width: 80vw;
+        height: 340px;
     }
 
     #login > div#imagem {
@@ -32,9 +33,26 @@
     #formulario > p {
     font-size: 1.2em;
 }
+
+input[type=submit]:hover {
+    background:linear-gradient(to right, #00168C, 85%,transparent);
+    transition: .3s;
 }
 
-/* -------------------DESKTOP AND PCs-------------------*/
+.botao {
+    width: 100%;
+}
+
+
+.botao:hover {
+    background:linear-gradient(to right, #00168C, 85%,transparent);
+    color: rgb(0, 0, 0);
+}
+
+
+}
+
+/* -------------------DESKTOP-------------------*/
 
 @media screen and (min-width:992px) {
 
@@ -65,5 +83,10 @@
 
     #formulario > p {
     font-size: 1.4em;
+}
+
+.botao {
+    width: 100%;
+    
 }
 }
